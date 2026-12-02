@@ -97,7 +97,7 @@ impl Cnf {
         result
     }
 
-    // TSEITIN GATE ENCODINGS*
+    // TSEITIN GATE ENCODINGS* // could write a bit more
     fn add_and(&mut self, a: i32, b: i32, z: i32) {
         // z <-> (a AND b)
         self.add_clause(vec![-a, -b, z]);
